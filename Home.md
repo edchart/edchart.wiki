@@ -1,9 +1,9 @@
 Welcome to the edchart wiki!
 # Edchart Certification: Revolutionizing Online Learning with Global Recognition
 1. Introduction 
-Welcome to Edchart, a global leader in online certification. In this comprehensive article, we will delve into the world of online certifications, exploring how Edchart is transforming education through its cutting-edge certification programs.
+Welcome to Edchart, a global leader in [online certification](https://www.edchart.com/). In this comprehensive article, we will delve into the world of online certifications, exploring how Edchart is transforming education through its cutting-edge certification programs.
 
-Learn more about Edchart's vision and mission [here](https://www.edchart.com/).
+Learn more about Edchart's vision and mission.
 
 2. The Significance of [online certification](https://www.edchart.com/)
 In an ever-evolving educational landscape, online certifications have become pivotal in recognizing individuals' expertise. Edchart, as a market leader, stands at the forefront, providing a platform for learners worldwide to validate their skills.
@@ -21,7 +21,7 @@ Edchart's commitment to recognizing expertise extends to its online exam experie
 5. The Global Partnership: Edchart and CREDLY
 Edchart has joined forces with CREDLY to manage global credentials effectively. Understand the significance of this partnership, how it benefits certification holders, and the global recognition it brings to Edchart-certified individuals.
 
-Explore the partnership between Edchart and CREDLY [here](https://www.credly.com/organizations/edchart-technologies).
+Explore the partnership between Edchart and [CREDLY](https://www.credly.com/organizations/edchart-technologies).
 
 6. The SEO Impact of "Edchart Certification"
 Delve into the SEO strategies employed by Edchart to enhance the visibility of its certification programs. Understand the significance of the keyword "Edchart certification" and how it contributes to a strong online presence.
